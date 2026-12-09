@@ -2,7 +2,9 @@
 
 내가 정한 법령이 지난번 확인 뒤에 바뀌었는지 확인하고, 바뀐 법령만 골라 바뀐 조문을 알려 주는 ChatGPT 스킬입니다.
 
-*A ChatGPT skill that checks a watchlist of Korean statutes for amendments since the last check and reports only what changed, with the old and new article text.*
+**ChatGPT dot을 활용합니다.** dot에 감시 목록을 맡기면 정한 시각마다 확인하고, 바뀐 법령이 있을 때만 알려 줍니다.
+
+*A ChatGPT skill that checks a watchlist of Korean statutes for amendments since the last check and reports only what changed, with the old and new article text. Built for ChatGPT dot.*
 
 ![dot에 법령 다섯 개를 확인해 달라고 요청하자 국가공무원법 한 건이 바뀌었다고 알리고, 제71조의 개정 전과 개정 후 조문을 보여 주는 모습](docs/demo.gif)
 
